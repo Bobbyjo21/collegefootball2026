@@ -1,13 +1,13 @@
 {
   "season": 2026,
-  "asOf": "2026-12-04T22:41:34.004Z",
+  "asOf": "2026-12-05T04:35:27.327Z",
   "method": "Current simulator Balanced mode, pre-week cumulative stats, prior completed games only; preseason fixed BASE ratings and talent priors. Target score (analytic model), not a random Monte Carlo draw. Recorded CFBD provider spread, not necessarily verified closing timestamp.",
-  "games": 743,
-  "wins": 359,
-  "losses": 362,
+  "games": 746,
+  "wins": 361,
+  "losses": 363,
   "pushes": 22,
   "noPicks": 0,
-  "accuracy": 49.79,
+  "accuracy": 49.86,
   "ungraded": 148,
   "errors": [],
   "byWeek": [
@@ -140,6 +140,16 @@
       "noPicks": 0,
       "accuracy": 42.19,
       "ungraded": 2
+    },
+    {
+      "week": 14,
+      "games": 3,
+      "wins": 2,
+      "losses": 1,
+      "pushes": 0,
+      "noPicks": 0,
+      "accuracy": 66.67,
+      "ungraded": 0
     }
   ],
   "missing": [
@@ -151,26 +161,26 @@
     },
     {
       "week": 1,
-      "away": "Bethune-Cookman",
-      "home": "UCF",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
-      "away": "UAlbany",
-      "home": "Buffalo",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
       "away": "Merrimack",
       "home": "Delaware",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 1,
+      "away": "Bethune-Cookman",
+      "home": "UCF",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
       "away": "West Georgia",
       "home": "Kennesaw State",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
+      "away": "UAlbany",
+      "home": "Buffalo",
       "reason": "Team absent from site ratings"
     },
     {
@@ -193,14 +203,14 @@
     },
     {
       "week": 1,
-      "away": "Indiana State",
-      "home": "Purdue",
+      "away": "North Carolina A&T",
+      "home": "Georgia State",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 1,
-      "away": "North Carolina A&T",
-      "home": "Georgia State",
+      "away": "Indiana State",
+      "home": "Purdue",
       "reason": "Team absent from site ratings"
     },
     {
@@ -211,14 +221,14 @@
     },
     {
       "week": 1,
-      "away": "New Hampshire",
-      "home": "Syracuse",
+      "away": "Tarleton State",
+      "home": "Bowling Green",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 1,
-      "away": "Lafayette",
-      "home": "UConn",
+      "away": "New Hampshire",
+      "home": "Syracuse",
       "reason": "Team absent from site ratings"
     },
     {
@@ -229,20 +239,20 @@
     },
     {
       "week": 1,
-      "away": "Tarleton State",
-      "home": "Bowling Green",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
-      "away": "Duquesne",
-      "home": "Air Force",
+      "away": "Lafayette",
+      "home": "UConn",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 1,
       "away": "Southeast Missouri State",
       "home": "Iowa State",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
+      "away": "Duquesne",
+      "home": "Air Force",
       "reason": "Team absent from site ratings"
     },
     {
@@ -265,8 +275,20 @@
     },
     {
       "week": 1,
+      "away": "UT Rio Grande Valley",
+      "home": "UTSA",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
       "away": "Furman",
       "home": "Tennessee",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
+      "away": "Towson",
+      "home": "Navy",
       "reason": "Team absent from site ratings"
     },
     {
@@ -283,20 +305,8 @@
     },
     {
       "week": 1,
-      "away": "Towson",
-      "home": "Navy",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
       "away": "The Citadel",
       "home": "Charlotte",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
-      "away": "UT Rio Grande Valley",
-      "home": "UTSA",
       "reason": "Team absent from site ratings"
     },
     {
@@ -319,18 +329,6 @@
     },
     {
       "week": 1,
-      "away": "SE Louisiana",
-      "home": "South Alabama",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
-      "away": "Idaho State",
-      "home": "Utah State",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
       "away": "Murray State",
       "home": "Middle Tennessee",
       "reason": "Team absent from site ratings"
@@ -339,18 +337,6 @@
       "week": 1,
       "away": "Abilene Christian",
       "home": "Texas Tech",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
-      "away": "Houston Christian",
-      "home": "Rice",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
-      "away": "Charleston Southern",
-      "home": "Georgia Southern",
       "reason": "Team absent from site ratings"
     },
     {
@@ -373,6 +359,30 @@
     },
     {
       "week": 1,
+      "away": "Houston Christian",
+      "home": "Rice",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
+      "away": "Charleston Southern",
+      "home": "Georgia Southern",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
+      "away": "Idaho State",
+      "home": "Utah State",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
+      "away": "SE Louisiana",
+      "home": "South Alabama",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
       "away": "Northwestern State",
       "home": "Louisiana Tech",
       "reason": "Team absent from site ratings"
@@ -381,18 +391,6 @@
       "week": 1,
       "away": "VMI",
       "home": "Virginia Tech",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
-      "away": "Utah Tech",
-      "home": "BYU",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 1,
-      "away": "South Dakota State",
-      "home": "Northwestern",
       "reason": "Team absent from site ratings"
     },
     {
@@ -409,20 +407,32 @@
     },
     {
       "week": 1,
+      "away": "Utah Tech",
+      "home": "BYU",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
+      "away": "South Dakota State",
+      "home": "Northwestern",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 1,
       "away": "Mercyhurst",
       "home": "New Mexico State",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 1,
-      "away": "Portland State",
-      "home": "San Diego State",
+      "away": "Northern Arizona",
+      "home": "Arizona",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 1,
-      "away": "Northern Arizona",
-      "home": "Arizona",
+      "away": "Portland State",
+      "home": "San Diego State",
       "reason": "Team absent from site ratings"
     },
     {
@@ -445,6 +455,12 @@
     },
     {
       "week": 2,
+      "away": "Richmond",
+      "home": "NC State",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
       "away": "Norfolk State",
       "home": "Virginia",
       "reason": "Team absent from site ratings"
@@ -457,38 +473,8 @@
     },
     {
       "week": 2,
-      "away": "Richmond",
-      "home": "NC State",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "Wofford",
-      "home": "Kent State",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
       "away": "App State",
       "home": "East Carolina",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "Howard",
-      "home": "Indiana",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "Gardner-Webb",
-      "home": "Liberty",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "Wagner",
-      "home": "James Madison",
       "reason": "Team absent from site ratings"
     },
     {
@@ -499,14 +485,26 @@
     },
     {
       "week": 2,
-      "away": "Colgate",
-      "home": "Central Michigan",
+      "away": "Gardner-Webb",
+      "home": "Liberty",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 2,
-      "away": "UT Martin",
-      "home": "West Virginia",
+      "away": "Howard",
+      "home": "Indiana",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
+      "away": "Wagner",
+      "home": "James Madison",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
+      "away": "Wofford",
+      "home": "Kent State",
       "reason": "Team absent from site ratings"
     },
     {
@@ -517,20 +515,20 @@
     },
     {
       "week": 2,
+      "away": "UT Martin",
+      "home": "West Virginia",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
+      "away": "Colgate",
+      "home": "Central Michigan",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
       "away": "Stony Brook",
       "home": "Ball State",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "Robert Morris",
-      "home": "Akron",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "Sacred Heart",
-      "home": "Massachusetts",
       "reason": "Team absent from site ratings"
     },
     {
@@ -541,14 +539,20 @@
     },
     {
       "week": 2,
+      "away": "Sacred Heart",
+      "home": "Massachusetts",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
       "away": "Central Connecticut",
       "home": "Toledo",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 2,
-      "away": "Northern Colorado",
-      "home": "Wyoming",
+      "away": "Robert Morris",
+      "home": "Akron",
       "reason": "Team absent from site ratings"
     },
     {
@@ -559,14 +563,20 @@
     },
     {
       "week": 2,
+      "away": "Alabama State",
+      "home": "Troy",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
       "away": "Mercyhurst",
       "home": "New Mexico",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 2,
-      "away": "Alabama State",
-      "home": "Troy",
+      "away": "Northern Colorado",
+      "home": "Wyoming",
       "reason": "Team absent from site ratings"
     },
     {
@@ -583,14 +593,32 @@
     },
     {
       "week": 2,
-      "away": "Western Carolina",
-      "home": "Cincinnati",
+      "away": "Southern",
+      "home": "Houston",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
+      "away": "West Georgia",
+      "home": "Arkansas State",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 2,
       "away": "Lindenwood",
       "home": "Missouri State",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
+      "away": "Illinois State",
+      "home": "Northern Illinois",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 2,
+      "away": "Western Carolina",
+      "home": "Cincinnati",
       "reason": "Team absent from site ratings"
     },
     {
@@ -603,24 +631,6 @@
       "week": 2,
       "away": "Towson",
       "home": "South Carolina",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "Southern",
-      "home": "Houston",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "Illinois State",
-      "home": "Northern Illinois",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 2,
-      "away": "West Georgia",
-      "home": "Arkansas State",
       "reason": "Team absent from site ratings"
     },
     {
@@ -679,20 +689,20 @@
     },
     {
       "week": 3,
-      "away": "Southern Illinois",
-      "home": "Illinois",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 3,
       "away": "Maine",
       "home": "Boston College",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 3,
-      "away": "Stonehill",
-      "home": "Massachusetts",
+      "away": "Southern Illinois",
+      "home": "Illinois",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 3,
+      "away": "Wagner",
+      "home": "California",
       "reason": "Team absent from site ratings"
     },
     {
@@ -703,8 +713,8 @@
     },
     {
       "week": 3,
-      "away": "Wagner",
-      "home": "California",
+      "away": "Stonehill",
+      "home": "Massachusetts",
       "reason": "Team absent from site ratings"
     },
     {
@@ -733,6 +743,12 @@
     },
     {
       "week": 3,
+      "away": "Delaware State",
+      "home": "South Florida",
+      "reason": "Team absent from site ratings"
+    },
+    {
+      "week": 3,
       "away": "Nicholls",
       "home": "Sam Houston",
       "reason": "Team absent from site ratings"
@@ -745,20 +761,14 @@
     },
     {
       "week": 3,
-      "away": "Delaware State",
-      "home": "South Florida",
+      "away": "North Dakota",
+      "home": "Nebraska",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 3,
       "away": "Eastern Washington",
       "home": "Washington",
-      "reason": "Team absent from site ratings"
-    },
-    {
-      "week": 3,
-      "away": "North Dakota",
-      "home": "Nebraska",
       "reason": "Team absent from site ratings"
     },
     {
@@ -811,14 +821,14 @@
     },
     {
       "week": 4,
-      "away": "Gardner-Webb",
-      "home": "Marshall",
+      "away": "Robert Morris",
+      "home": "Buffalo",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 4,
-      "away": "Robert Morris",
-      "home": "Buffalo",
+      "away": "Gardner-Webb",
+      "home": "Marshall",
       "reason": "Team absent from site ratings"
     },
     {
@@ -871,14 +881,14 @@
     },
     {
       "week": 5,
-      "away": "Samford",
-      "home": "UAB",
+      "away": "Eastern Michigan",
+      "home": "Massachusetts",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 5,
-      "away": "Eastern Michigan",
-      "home": "Massachusetts",
+      "away": "Samford",
+      "home": "UAB",
       "reason": "Team absent from site ratings"
     },
     {
@@ -919,14 +929,14 @@
     },
     {
       "week": 7,
-      "away": "The Citadel",
-      "home": "Texas A&M",
+      "away": "Massachusetts",
+      "home": "Buffalo",
       "reason": "Team absent from site ratings"
     },
     {
       "week": 7,
-      "away": "Massachusetts",
-      "home": "Buffalo",
+      "away": "The Citadel",
+      "home": "Texas A&M",
       "reason": "Team absent from site ratings"
     },
     {
